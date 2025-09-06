@@ -630,6 +630,12 @@ function generatePlotConfig() {
 			click: showHelp
 		});
 	}
+	
+	// Add AI Assistant button
+	newModeBarButtons.push({ name: 'AI Assistant',
+		icon: viewerVars.icons['solid/robot'],
+		click: function() { $('#aiAssistantModal').modal('show'); }
+	});
 
 
 	// Add mode bar buttons for start+end time etc
