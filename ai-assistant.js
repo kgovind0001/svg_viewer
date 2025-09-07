@@ -90,7 +90,7 @@ const AIAssistantService = {
         if (typeof viewerVars === 'undefined') {
             return {};
         }
-
+        console.log("viewerVars",viewerVars)
         return {
             currentPVs: viewerVars.pvs || [],
             timeRange: {

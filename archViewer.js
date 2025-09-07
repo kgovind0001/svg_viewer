@@ -56,7 +56,7 @@ let lastUnit = null;
 // This is one of the integration points with the server.
 // This should default to a path relative location that works from the appliance UI.
 // To develop/debug, override this to a absolute URL of the server with the data you are going to use for debugging/developing.
-viewerVars.serverURL = "../../data";
+viewerVars.serverURL = "http://localhost:17665/retrieval/data";
 
 // We support posting to an elog; by default we post to a "postToElog" endpoint relative to the viewer.
 // The endpoint gets a multipart mime document with "comment", "link" and "snapshot" elements.
@@ -129,7 +129,7 @@ function parseURLParameters() {
 		queries = queryString.substring(1).split("&");
 		for ( i = 0, l = queries.length; i < l; i++ ) {
 			var parts = queries[i].split('='), name = parts[0], val =  decodeURIComponent(parts[1]);
-			// console.log("Name="+name+"Val="+val);
+			console.log("Name="+name+"Val="+val);
 			switch(name) {
 				case "pv":
 					viewerVars.pvs.push(val);
